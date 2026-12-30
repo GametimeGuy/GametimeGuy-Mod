@@ -1,0 +1,14 @@
+{
+  "geode": "v4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074",
+    "ios": "2.2074"
+  },
+  "id": "youandfriend.qol-mod-menu",
+  "name": "Friend QOL Mod Menu",
+  "version": "v1.0.0",
+  "developer": "You & Friend",
+  "description": "Multi-tab QOL, HUD, visual, and fun mod menu for Android and PC."
+}
